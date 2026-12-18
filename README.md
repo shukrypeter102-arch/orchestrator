@@ -32,7 +32,7 @@ This repository's documentation has been updated to reflect branding for PMCosme
 
 Support / Contact
 
-For questions about PMCosmetics distributions and publishing, contact via WhatsApp: https://wa.me/c/201055655649
+For questions about PMCosmetics distributions and publishing, contact via WhatsApp: https://wa.me/201277981581
 
 ## Building and Installing
 
